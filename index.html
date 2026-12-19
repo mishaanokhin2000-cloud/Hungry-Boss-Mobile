@@ -13,8 +13,8 @@
     />
     <meta name="theme-color" content="#183fd6" />
     <link rel="icon" href="./assets/p20-DKmbrJPT.webp" />
-    <script type="module" crossorigin src="./assets/index-Df8-pyaW.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-DSKTu9Bk.css">
+    <script type="module" crossorigin src="./assets/index-D09i5ulO.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-0AMFQlL4.css">
   </head>
   <body>
     <svg aria-hidden="true" width="0" height="0" style="position: absolute">
@@ -201,7 +201,79 @@
         <div class="bonus" hidden>
           К любому мясу на углях — 100 г свежих овощей в подарок.
         </div>
-        <div class="cards"></div>
+        <div class="cards">
+          <aside class="guest-ticket" aria-label="Отзывы гостей">
+            <div class="ticket-copy">
+              <div class="ticket-head">
+                <a href="#reviews">Говорят гости</a>
+                <div class="ticket-controls">
+                  <button
+                    type="button"
+                    aria-label="Предыдущий отзыв"
+                    data-icon="arrow"
+                  ></button>
+                  <button
+                    type="button"
+                    aria-label="Следующий отзыв"
+                    data-icon="arrow"
+                  ></button>
+                </div>
+              </div>
+              <div class="ticket-quote" aria-live="polite" aria-atomic="true">
+                <p></p>
+                <span class="ticket-author"></span>
+              </div>
+            </div>
+            <a class="ticket-score" href="#reviews">
+              <div class="ticket-number">
+                <b></b>
+                <svg
+                  class="ticket-line"
+                  viewBox="0 0 170 25"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 20Q62 0 166 7Q110 9 63 21"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <svg
+                  class="ticket-star"
+                  viewBox="0 0 130 130"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="var(--cream)"
+                    stroke-width="6"
+                    stroke-linejoin="round"
+                    d="M61 11Q66 1 72 12L87 41L119 46Q130 48 122 57L98 80L103 113Q105 126 93 120L64 105L34 120Q21 126 24 113L30 80L7 56Q-1 48 11 46L44 41Z"
+                  />
+                  <g fill="var(--navy)" transform="rotate(-9 64 67)">
+                    <ellipse cx="48" cy="58" rx="4.3" ry="10" />
+                    <ellipse cx="69" cy="58" rx="4.3" ry="10" />
+                    <path
+                      d="M38 74C45 95 76 94 86 69M34 76L41 71M82 67L90 71"
+                      fill="none"
+                      stroke="var(--navy)"
+                      stroke-width="4"
+                      stroke-linecap="round"
+                    />
+                  </g>
+                </svg>
+              </div>
+              <span class="ticket-rating"></span>
+              <div class="ticket-mini">
+                <p></p>
+                <span class="ticket-author"></span>
+              </div>
+            </a>
+          </aside>
+        </div>
       </section>
       <section id="sets" class="pad">
         <div class="ink" aria-hidden="true">
@@ -273,23 +345,30 @@
             target="_blank"
             rel="noopener"
             class="rating"
-            ><b>★ 4,9</b> 146 оценок в 2ГИС</a
+            ><b>★ <span>4,9</span></b> <span>146 оценок в 2ГИС</span></a
           >
         </div>
         <div class="quotes">
           <blockquote>
-            Сочный, свежий, яркий вкус, лучшие бургеры в Нижневартовске!<cite
-              >Ирина Шостак</cite
+            <span
+              >Сочный, свежий, яркий вкус, лучшие бургеры в
+              Нижневартовске!</span
             >
+            <cite>Ирина Шостак</cite>
+          </blockquote>
+          <blockquote class="featured-review">
+            <span
+              ><span class="review-excerpt">Всё было очень вкусно!</span>
+              Доставка быстрая, блюда приехали горячими, сочными 😍 Рекомендую
+              👍🏻</span
+            >
+            <cite>Arina Sayanova</cite>
           </blockquote>
           <blockquote>
-            Всё было очень вкусно! Доставка быстрая, блюда приехали горячими,
-            сочными 😍 Рекомендую 👍🏻<cite>Arina Sayanova</cite>
-          </blockquote>
-          <blockquote>
-            Повары профессионалы своего дела, отдельно удивил цезарь)<cite
-              >Илья Евстигнеев</cite
+            <span
+              >Повары профессионалы своего дела, отдельно удивил цезарь)</span
             >
+            <cite>Илья Евстигнеев</cite>
           </blockquote>
         </div>
       </section>
